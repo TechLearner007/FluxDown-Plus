@@ -1,5 +1,14 @@
 # FluxDown Plus
 
+## New: Update 4 — UI Preview (30 December 2026)
+
+**[Download Update 4 APK (ARM64)](https://github.com/TechLearner007/FluxDown-Plus/releases/download/v0.6.14-plus.4/FluxDown-Plus-0.6.14-update4-arm64.apk)** · [Complete Update 4 source ZIP](https://github.com/TechLearner007/FluxDown-Plus/releases/download/v0.6.14-plus.4/FluxDown-Plus-0.6.14-update4-public-source.zip) · [Release notes and checksums](https://github.com/TechLearner007/FluxDown-Plus/releases/tag/v0.6.14-plus.4)
+
+Bento browser settings, integrated browser, and a circular selection highlight in the glass navigation dock. Same signing certificate as Update 3; build and offline checks passed, handset UI validation pending. Use the complete source ZIP for Update 4 build instructions (the documentation below describes Update 3).
+
+### Previous release: Update 3
+
+
 [![Download APK](https://img.shields.io/badge/Download-APK-brightgreen?style=for-the-badge&logo=android)](https://github.com/TechLearner007/FluxDown-Plus/releases/download/v0.6.14-plus.3/FluxDown-Plus-0.6.14-update3-arm64.apk)
 
 **[Download APK (ARM64)](https://github.com/TechLearner007/FluxDown-Plus/releases/download/v0.6.14-plus.3/FluxDown-Plus-0.6.14-update3-arm64.apk)** · [Complete source ZIP](https://github.com/TechLearner007/FluxDown-Plus/releases/download/v0.6.14-plus.3/FluxDown-Plus-0.6.14-update3-public-source.zip) · [Release notes](https://github.com/TechLearner007/FluxDown-Plus/releases/tag/v0.6.14-plus.3)
